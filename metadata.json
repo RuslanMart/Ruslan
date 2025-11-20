@@ -1,0 +1,7 @@
+{
+  "name": "MelodyMaster AI Architect",
+  "description": "A comprehensive frontend prototype and technical specification generator for a music analysis application. Features real-time audio visualization and AI-powered technical documentation generation.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
